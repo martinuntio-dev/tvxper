@@ -54,6 +54,41 @@ http://38.250.174.39:8199/play/a03o/index.m3u8
 #EXTVLCOPT:network-caching=1000
 http://190.93.224.42/LIGA-1-MAX/index.m3u8
 
+#EXTINF:0,History (México) (720p)
+#EXTVLCOPT:network-caching=1000
+https://streaming.onnethn.com/HISTORY_HD/playlist.m3u8
+
+#EXTINF:0,History Latin America Sur
+#EXTVLCOPT:network-caching=1000
+http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/37.m3u8
+
+#EXTINF:-1 tvg-id="NationalGeographic.mx@SD",National Geographic (1080p)
+http://138.121.15.230:9002/NAT-GEO/index.m3u8
+
+#EXTINF:0,History 2 Latin America (1080p)
+#EXTVLCOPT:network-caching=1000
+http://138.121.15.230:9002/HISTORY-2/index.m3u8
+
+#EXTINF:0,A&E Latin America (1080p)
+#EXTVLCOPT:network-caching=1000
+http://138.121.15.230:9002/A&E/index.m3u8
+
+#EXTINF:0,Discovery Channel Latin America (1080p)
+#EXTVLCOPT:network-caching=1000
+http://45.171.64.30:6060/play/a032/index.m3u8
+
+#EXTINF:0,Discovery Channel Latin America Sur
+#EXTVLCOPT:network-caching=1000
+http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/20.m3u8
+
+#EXTINF:0,A&E Latin America (1080p)
+#EXTVLCOPT:network-caching=1000
+http://138.121.15.230:9002/A&E/index.m3u8
+
+#EXTINF:0,AXN Latin America Andes (1080p)
+#EXTVLCOPT:network-caching=1000
+http://181.78.8.199:8000/play/a0cu/index.m3u8
+
 #EXTINF:0,Via Television (720p) [Not 24/7]
 #EXTVLCOPT:network-caching=1000
 https://videoserver.tmcreativos.com:19360/cablerasvia/cablerasvia.m3u8
@@ -82,13 +117,56 @@ https://streamtv.onliv3.online:1936/karibtv/karibtv/playlist.m3u8
 #EXTVLCOPT:network-caching=1000
 https://live-evg8.tv360.bitel.com.pe/bitel/uranioyurimaguasSRT/playlist.m3u8
 
-#EXTINF:0,USMPTV (720p)
-#EXTVLCOPT:network-caching=1000
-http://187.102.210.46/USMP/index.m3u8
+#EXTINF:-1 tvg-id="SonyChannel.mx@SD",Sony Channel (720p)
+https://streaming.onnethn.com/SONY_HD/index.m3u8
 
-#EXTINF:0,Hola! TV Latin America (720p)
+#EXTINF:-1 tvg-id="Golden.mx@Panregional",Golden (720p)
+https://streaming.onnethn.com/GOLDEN_HD/index.m3u8
+
+#EXTINF:0,Star Channel Latin America Sur
 #EXTVLCOPT:network-caching=1000
-https://streaming.onnethn.com/HOLA_TV/playlist.m3u8
+http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/51.m3u8
+
+#EXTINF:11,SPACE HD
+#EXTVLCOPT:network-caching=1000
+http://45.171.64.30:6060/play/a04n/index.m3u8
+
+#EXTINF:0,Cinecanal Pacific (1080p)
+#EXTVLCOPT:network-caching=1000
+http://138.121.15.230:9002/CINECANAL/index.m3u8
+
+#EXTINF:0,Studio Universal Latin America (1080p)
+#EXTVLCOPT:network-caching=1000
+http://138.121.15.230:9002/STUDIO-UNIVERSAL/index.m3u8
+
+#EXTINF:0,Warner Channel Sur
+#EXTVLCOPT:network-caching=1000
+http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/68.m3u8
+
+#EXTINF:-1 tvg-id="AdrenalinaPuraTV.us@SD",Adrenalina Pura TV (720p)
+https://jmp2.uk/plu-61b793ccf571b80007b7a610.m3u8
+
+#EXTINF:-1 tvg-id="PlutoTVEstrellasdeAccion.us@SD",Estrellas de Acción
+https://jmp2.uk/plu-5e972a21ad709d00074195ba.m3u8
+
+#EXTINF:-1 tvg-id="PlutoTVAventura.us@LatAm",Pluto TV Aventura
+https://jmp2.uk/plu-5ddc266f80e3550009136843.m3u8
+
+#EXTINF:-1 tvg-id="PlutoTVCineAccion.us@LatAm",Pluto TV Cine Acción
+https://jmp2.uk/plu-5dcb62e63d4d8f0009f36881.m3u8
+
+#EXTINF:-1 tvg-id="PlutoTVDocumentales.us@LatAm",Pluto TV Documentales
+https://jmp2.uk/plu-5ddc503ac7ef120009b101a2.m3u8
+
+#EXTINF:-1 tvg-id="PlutoTVSeriesdeAccion.us@LatAm",Pluto TV Series de Acción
+https://jmp2.uk/plu-6479ff1c17f5e10008ad2797.m3u8
+
+#EXTINF:-1 tvg-id="XtremaAccion.ar@SD",Xtrema Accion
+#EXTVLCOPT:http-referrer=https://xtrematv.com/?p=1434
+https://stmv6.voxtvhd.com.br/cineaccion/cineaccion/playlist.m3u8
+
+#EXTINF:-1 tvg-id="EuronewsSpanish.fr@SD",Euronews Español (684p)
+https://jmp2.uk/plu-619d59b7cbef25000728221c.m3u8
 
 #EXTINF:0,CVN TV
 #EXTVLCOPT:network-caching=1000
@@ -118,10 +196,6 @@ https://livestream.perucast.com/hls/stream.m3u8
 #EXTVLCOPT:network-caching=1000
 https://live-evg10.tv360.bitel.com.pe/bitel/bicolorpremium_abr/bitel/bicolorpremium_720p/chunks.m3u8
 
-#EXTINF:11,SPACE HD
-#EXTVLCOPT:network-caching=1000
-http://45.171.64.30:6060/play/a04n/index.m3u8
-
 #EXTINF:11,Disney Channel Latin America (1080p)
 #EXTVLCOPT:network-caching=1000
 http://45.185.163.75:8000/play/a02j/index.m3u8
@@ -134,30 +208,28 @@ http://190.93.224.42/LA-TELE/index.m3u8
 #EXTVLCOPT:network-caching=1000
 https://srt.tvdatta.com/tvenlinea/index.m3u8
 
-#EXTINF:0,Trivu (1080p)
-#EXTVLCOPT:network-caching=1000
-http://190.93.224.42/TRIVU-TV/index.m3u8
+#EXTINF:-1 tvg-id="ESPNPremium.ar@HD",ESPN Premium HD
+http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/116.m3u8
 
-#EXTINF:0,A&E Latin America (1080p)
+#EXTINF:11,ESPN_2
 #EXTVLCOPT:network-caching=1000
-http://138.121.15.230:9002/A&E/index.m3u8
+http://38.211.118.56:50002/play/a0fa/index.m3u8
 
-#EXTINF:0,Discovery Channel Latin America (1080p)
+#EXTINF:0,ESPN 3 Latin America (1080p)
 #EXTVLCOPT:network-caching=1000
-http://45.171.64.30:6060/play/a032/index.m3u8
+http://38.250.174.39:8199/play/a01l/index.m3u8
 
-#EXTINF:0,A&E Latin America (1080p)
+#EXTINF:0,ESPN 4 Latin America (1080p)
 #EXTVLCOPT:network-caching=1000
-http://138.121.15.230:9002/A&E/index.m3u8
+http://38.250.174.39:8199/play/a03i/index.m3u8
 
-#EXTINF:0,AXN Latin America Andes (1080p)
+#EXTINF:0,ESPN 5 Latin America (1080p)
 #EXTVLCOPT:network-caching=1000
-http://181.78.8.199:8000/play/a0cu/index.m3u8
+http://181.78.12.119:16123/play/ch19/index.m3u8
 
-#EXTINF:0,Cinecanal Pacific (1080p)
+#EXTINF:0,ESPN 6 Latin America (1080p)
 #EXTVLCOPT:network-caching=1000
-http://138.121.15.230:9002/CINECANAL/index.m3u8
+http://38.250.174.39:8199/play/a01a/index.m3u8
 
-#EXTINF:0,Studio Universal Latin America (1080p)
-#EXTVLCOPT:network-caching=1000
-http://138.121.15.230:9002/STUDIO-UNIVERSAL/index.m3u8
+#EXTINF:-1 tvg-id="FoxSports.ar@HD",Fox Sports HD
+http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/1552.m3u8
